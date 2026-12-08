@@ -88,7 +88,7 @@ These behaviours are deliberate. Do not "improve" them without being asked.
    the market is closed, show the last session's time — never imply a
    quote is live when it is not.
 8. **The watchlist is the user's.** The default six symbols are the ones
-   he asked for (AAPL, MSFT, NVDA, META, VTI, SPY). Change them only
+   he asked for, META first (META, AAPL, MSFT, NVDA, VTI, SPY). Change them only
    when he asks, by editing `config.json`.
 
 ## How to verify it works

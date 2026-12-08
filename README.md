@@ -30,7 +30,7 @@ npm dependencies. Just `node server.js` and go. 📈
 
 Tap a stock and the chart opens big:
 
-![AAPL detail on the Muse Charm](screenshots/board-charm-detail.png)
+![META detail on the Muse Charm](screenshots/board-charm-detail.png)
 
 ## ✨ Meet Scarlett
 
@@ -79,8 +79,8 @@ PORT=8080 node server.js
 
 ## ⚙️ How it works
 
-- The board reads `config.json` for the watchlist (default: AAPL, MSFT,
-  NVDA, META, VTI, SPY) and the refresh interval (60 seconds).
+- The board reads `config.json` for the watchlist (default: META, AAPL, MSFT,
+  NVDA, VTI, SPY) and the refresh interval (60 seconds).
 - Quotes come from the Yahoo Finance chart API through the little proxy
   in `server.js` (`GET /api/quotes?symbols=AAPL,MSFT,...`), which also
   serves the page. The proxy exists because the API sends no CORS
