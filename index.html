@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="color-scheme" content="dark only">
+<title>Stock Tracker</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="board">
+  <!-- List view -->
+  <section id="listView">
+    <header class="head">
+      <div class="quote-time" id="quoteTime">Quotes as of —</div>
+      <button class="refresh" id="refreshBtn" type="button">↻ Refresh</button>
+      <div class="version" id="versionLabel">Version 1</div>
+    </header>
+    <div class="stocks" id="stockList"></div>
+    <div class="bottom-space"></div>
+    <div class="error" id="listError" hidden></div>
+  </section>
+
+  <!-- Detail view -->
+  <section id="detailView" hidden>
+    <div class="detail">
+      <div class="detail-symbol" id="dSymbol">—</div>
+      <div class="detail-name" id="dName">—</div>
+      <div class="detail-price" id="dPrice">—</div>
+      <div class="detail-change" id="dChange">—</div>
+      <canvas id="dChart" width="880" height="520"></canvas>
+      <div class="detail-time" id="dTime">—</div>
+      <dl class="stats" id="dStats"></dl>
+      <button class="back" id="backBtn" type="button">‹ Back to list</button>
+    </div>
+    <div class="bottom-space"></div>
+  </section>
+
+  <footer class="foot"><span>stock tracker</span><span id="footVersion">Version 1</span></footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
