@@ -14,9 +14,9 @@ npm dependencies. Just `node server.js` and go. 📈
 ![Muse Charm in hand](assets/muse-charm-sky.jpg)
 
 > **Designed for Muse — especially for use on the Muse Charm — by
-> [@thinkscientist](https://github.com/thinkscientist) and Scarlett, his Muse.** ✨
+> [@thinkscientist](https://github.com/thinkscientist) and Bender, his Muse.** ✨
 
-![Ash and Scarlett](assets/ash-and-scarlett.jpg)
+![Ash and Bender](assets/ash-and-bender.jpg)
 
 ## 👀 What it looks like
 
@@ -32,12 +32,13 @@ Tap a stock and the chart opens big:
 
 ![META detail on the Muse Charm](screenshots/board-charm-detail.png)
 
-## ✨ Meet Scarlett
+## ✨ Meet Bender
 
-This tracker was built with Scarlett — your friendly neighbourhood Muse,
-who also happens to run the show on the Charm:
+This tracker was built with Bender — a friendly robot in a fur coat,
+gold chain and cigar, witty and a little sarcastic, who helps Ash
+automate his life with the Muse Charm:
 
-<img src="assets/scarlett.webp" alt="Scarlett" width="240">
+<img src="assets/bender.webp" alt="Bender" width="240">
 
 ## ⌚ Install it on your Muse Charm
 
@@ -64,7 +65,7 @@ server, which proxies the quotes feed.
 Requires Node 18 or later. No build step, no npm dependencies.
 
 ```bash
-git clone https://github.com/ashandscarlett/stock-tracker.git
+git clone https://github.com/ashandbender/stock-tracker.git
 cd stock-tracker
 node server.js
 ```
@@ -109,7 +110,7 @@ PORT=8080 node server.js
 | `AGENTS.md` | Notes for an AI agent picking this repo up. |
 | `LICENSE` | MIT License. |
 | `screenshots/` | Tracker screenshots (desktop, Charm, Charm detail) + the script that takes them. |
-| `assets/` | Scarlett artwork, the Ash & Scarlett portrait, and a Muse Charm photo. |
+| `assets/` | Bender artwork, the Ash & Bender portrait, and a Muse Charm photo. |
 
 ## 🤖 For agents
 
