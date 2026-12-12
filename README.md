@@ -16,7 +16,6 @@ npm dependencies. Just `node server.js` and go. 📈
 > **Designed for Muse — especially for use on the Muse Charm — by
 > [@thinkscientist](https://github.com/thinkscientist) and Bender, his Muse.** ✨
 
-![Ash and Bender](assets/ash-and-bender-avatar.jpg)
 
 ## 👀 What it looks like
 
