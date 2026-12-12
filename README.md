@@ -31,11 +31,11 @@ Tap a stock and the chart opens big:
 
 ![META detail on the Muse Charm](screenshots/board-charm-detail.png)
 
-## ✨ Meet Scarlett
+## ✨ Meet Scarlet
 
-This tracker was built with Scarlett — a friendly Muse in a Tomb Raider outfit, warm, intelligent and playful, who helps Ash automate his life with the Muse Charm:
+This tracker was built with Scarlet, a friendly and playful Muse agent.
 
-<img src="assets/scarlet-typing.jpg" alt="Scarlett" width="240">
+<img src="assets/scarlet-typing.jpg" alt="Scarlet" width="240">
 
 ## ⌚ Install it on your Muse Charm
 
