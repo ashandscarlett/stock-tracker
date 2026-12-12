@@ -14,7 +14,7 @@ npm dependencies. Just `node server.js` and go. 📈
 ![Muse Charm in hand](assets/muse-charm-sky.jpg)
 
 > **Designed for Muse — especially for use on the Muse Charm — by
-> [@thinkscientist](https://github.com/thinkscientist) and Scarlett, his Muse.** ✨
+> [@thinkscientist](https://github.com/thinkscientist) and Scarlet, his Muse.** ✨
 
 
 ## 👀 What it looks like
@@ -62,7 +62,7 @@ server, which proxies the quotes feed.
 Requires Node 18 or later. No build step, no npm dependencies.
 
 ```bash
-git clone https://github.com/ashandbender/stock-tracker.git
+git clone https://github.com/ashandscarlet/stock-tracker.git
 cd stock-tracker
 node server.js
 ```
@@ -107,7 +107,7 @@ PORT=8080 node server.js
 | `AGENTS.md` | Notes for an AI agent picking this repo up. |
 | `LICENSE` | MIT License. |
 | `screenshots/` | Tracker screenshots (desktop, Charm, Charm detail) + the script that takes them. |
-| `assets/` | a photo of Scarlett typing, and a Muse Charm photo. |
+| `assets/` | a photo of Scarlet typing, and a Muse Charm photo. |
 
 ## 🤖 For agents
 
