@@ -60,7 +60,7 @@ node server.js
 | `README.md` | Human-facing docs: how to run, how it works, Charm install notes. |
 | `LICENSE` | MIT License. |
 | `screenshots/` | Tracker screenshots (desktop, Charm, Charm detail) + `shoot.py`, the Playwright script that retakes them against a running server. |
-| `assets/` | Images used by the README: Bender artwork, the Ash & Bender portrait, a Muse Charm photo. |
+| `assets/` | Images used by the README: a photo of Scarlett typing, a Muse Charm photo. |
 
 ## Tracker rules — do not change these
 

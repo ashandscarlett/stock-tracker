@@ -14,7 +14,7 @@ npm dependencies. Just `node server.js` and go. 📈
 ![Muse Charm in hand](assets/muse-charm-sky.jpg)
 
 > **Designed for Muse — especially for use on the Muse Charm — by
-> [@thinkscientist](https://github.com/thinkscientist) and Bender, his Muse.** ✨
+> [@thinkscientist](https://github.com/thinkscientist) and Scarlett, his Muse.** ✨
 
 
 ## 👀 What it looks like
@@ -31,13 +31,11 @@ Tap a stock and the chart opens big:
 
 ![META detail on the Muse Charm](screenshots/board-charm-detail.png)
 
-## ✨ Meet Bender
+## ✨ Meet Scarlett
 
-This tracker was built with Bender — a friendly robot in a fur coat,
-gold chain and cigar, witty and a little sarcastic, who helps Ash
-automate his life with the Muse Charm:
+This tracker was built with Scarlett — a friendly Muse in a Tomb Raider outfit, warm, intelligent and playful, who helps Ash automate his life with the Muse Charm:
 
-<img src="assets/bender.webp" alt="Bender" width="240">
+<img src="assets/scarlet-typing.jpg" alt="Scarlett" width="240">
 
 ## ⌚ Install it on your Muse Charm
 
@@ -109,7 +107,7 @@ PORT=8080 node server.js
 | `AGENTS.md` | Notes for an AI agent picking this repo up. |
 | `LICENSE` | MIT License. |
 | `screenshots/` | Tracker screenshots (desktop, Charm, Charm detail) + the script that takes them. |
-| `assets/` | Bender artwork, the Ash & Bender portrait, and a Muse Charm photo. |
+| `assets/` | a photo of Scarlett typing, and a Muse Charm photo. |
 
 ## 🤖 For agents
 
